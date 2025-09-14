@@ -1,0 +1,787 @@
+{
+  "report_date": "2025-09-14",
+  "generated_at": "2025-09-14T14:57:23.137495",
+  "summary": {
+    "total_requests": 16740,
+    "unique_visitors": 1270,
+    "error_rate": "12.41%",
+    "total_errors": 516,
+    "critical_errors": 46,
+    "performance_violations": 4
+  },
+  "access_analysis": {
+    "total_requests": 16740,
+    "unique_ips": 1270,
+    "status_code_breakdown": {
+      "200": 14183,
+      "404": 1423,
+      "503": 168,
+      "500": 305,
+      "302": 480,
+      "401": 94,
+      "429": 87
+    },
+    "top_urls": {
+      "/": 1976,
+      "/static/css/style.css": 1826,
+      "/products": 1614,
+      "/static/js/app.js": 1607,
+      "/static/images/logo.png": 1416,
+      "/search": 1159,
+      "/api/products": 949,
+      "/product/laptop-dell-xps13": 836,
+      "/login": 810,
+      "/product/iphone-14-pro": 728
+    },
+    "top_ips": {
+      "198.51.100.159": 26,
+      "172.16.0.120": 26,
+      "203.0.113.146": 25,
+      "203.0.113.239": 24,
+      "192.168.1.113": 24,
+      "192.168.1.78": 23,
+      "192.168.1.33": 23,
+      "198.51.100.91": 23,
+      "192.168.1.52": 23,
+      "172.16.0.141": 22
+    },
+    "hourly_traffic": {
+      "00:00": 180,
+      "01:00": 180,
+      "02:00": 180,
+      "03:00": 180,
+      "04:00": 180,
+      "05:00": 180,
+      "06:00": 180,
+      "07:00": 600,
+      "08:00": 600,
+      "09:00": 900,
+      "10:00": 900,
+      "11:00": 900,
+      "12:00": 900,
+      "13:00": 900,
+      "14:00": 900,
+      "15:00": 900,
+      "16:00": 900,
+      "17:00": 900,
+      "18:00": 1200,
+      "19:00": 1200,
+      "20:00": 1200,
+      "21:00": 1200,
+      "22:00": 1200,
+      "23:00": 180
+    },
+    "error_rate_percent": 12.407407407407407,
+    "avg_response_size": 21005.63864994026,
+    "suspicious_ips": []
+  },
+  "error_analysis": {
+    "total_errors": 516,
+    "severity_breakdown": {
+      "DEBUG": 19,
+      "INFO": 122,
+      "WARN": 123,
+      "ERROR": 206,
+      "CRITICAL": 46
+    },
+    "component_errors": {
+      "database": 117,
+      "inventory_service": 91,
+      "user_auth": 75,
+      "cache_layer": 74,
+      "payment_processor": 74,
+      "search_engine": 49,
+      "email_service": 36
+    },
+    "error_patterns": {
+      "Inventory": 12,
+      "Failed": 6,
+      "Deadlock": 17,
+      "Barcode": 10,
+      "Index": 19,
+      "Reserved": 16,
+      "Elasticsearch": 7,
+      "Distributed": 10,
+      "JWT": 8,
+      "Payment": 33,
+      "Session": 11,
+      "Order": 4,
+      "Search": 23,
+      "Account": 12,
+      "Cache": 44,
+      "Two-factor": 10,
+      "OAuth": 14,
+      "Category": 9,
+      "User": 4,
+      "Replication": 15,
+      "Stock": 13,
+      "Connection": 30,
+      "Faceted": 3,
+      "Email": 14,
+      "Memory": 13,
+      "Query": 18,
+      "Product": 30,
+      "Database": 9,
+      "Mailing": 5,
+      "Credit": 14,
+      "Backup": 14,
+      "Currency": 7,
+      "Insufficient": 7,
+      "Supplier": 10,
+      "Password": 10,
+      "Fraud": 9,
+      "SMTP": 5,
+      "Spam": 4,
+      "Newsletter": 4,
+      "Invalid": 4,
+      "Redis": 7,
+      "Autocomplete": 2
+    },
+    "critical_errors": [
+      {
+        "timestamp": "2025-09-12T00:14:03",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-3401692",
+          "response_time_ms": 8559
+        }
+      },
+      {
+        "timestamp": "2025-09-12T00:20:16",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-3186045"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T00:37:36",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-4704332",
+          "response_time_ms": 9823
+        }
+      },
+      {
+        "timestamp": "2025-09-12T01:47:12",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-5783625",
+          "response_time_ms": 15981
+        }
+      },
+      {
+        "timestamp": "2025-09-12T01:50:04",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-2278465",
+          "response_time_ms": 12571
+        }
+      },
+      {
+        "timestamp": "2025-09-12T02:26:06",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-7675055",
+          "response_time_ms": 18845
+        }
+      },
+      {
+        "timestamp": "2025-09-12T03:04:27",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-6622860"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T07:11:23",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-9446199",
+          "response_time_ms": 429,
+          "error_code": "E003"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T07:24:34",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-5021094",
+          "response_time_ms": 22857
+        }
+      },
+      {
+        "timestamp": "2025-09-12T07:59:31",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-5964132",
+          "response_time_ms": 3717,
+          "error_code": "E002"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T08:04:29",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-3068308",
+          "response_time_ms": 27672
+        }
+      },
+      {
+        "timestamp": "2025-09-12T10:17:56",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-2995360",
+          "response_time_ms": 22325
+        }
+      },
+      {
+        "timestamp": "2025-09-12T11:08:58",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-7598479"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T11:49:07",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-9563609"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T13:13:50",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-2213275",
+          "response_time_ms": 13803
+        }
+      },
+      {
+        "timestamp": "2025-09-12T13:26:26",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-4456376",
+          "response_time_ms": 29569
+        }
+      },
+      {
+        "timestamp": "2025-09-12T13:42:06",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-4458594",
+          "response_time_ms": 7300
+        }
+      },
+      {
+        "timestamp": "2025-09-12T14:13:08",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-2122430",
+          "response_time_ms": 28454
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:00:40",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-7696498",
+          "response_time_ms": 13568
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:15:24",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-7689460",
+          "response_time_ms": 25598
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:29:31",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-4268026"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:34:27",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-2687385",
+          "response_time_ms": 5294,
+          "error_code": "E002"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:48:30",
+        "component": "database",
+        "message": "Replication lag exceeds threshold",
+        "context": {
+          "request_id": "req-3898811",
+          "response_time_ms": 2233
+        }
+      },
+      {
+        "timestamp": "2025-09-12T15:52:13",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-5542764"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T17:26:02",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-8583434",
+          "response_time_ms": 5838
+        }
+      },
+      {
+        "timestamp": "2025-09-12T18:09:36",
+        "component": "payment_processor",
+        "message": "Payment processor API rate limit exceeded",
+        "context": {
+          "request_id": "req-6335269",
+          "user_id": 20561,
+          "session_id": "sess_810658"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T18:33:30",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-8432711",
+          "response_time_ms": 25071
+        }
+      },
+      {
+        "timestamp": "2025-09-12T18:42:41",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-2496985",
+          "response_time_ms": 26290
+        }
+      },
+      {
+        "timestamp": "2025-09-12T18:53:09",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-2483754",
+          "response_time_ms": 24617
+        }
+      },
+      {
+        "timestamp": "2025-09-12T19:59:55",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-4018921",
+          "response_time_ms": 10512
+        }
+      },
+      {
+        "timestamp": "2025-09-12T20:23:52",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-5127169",
+          "response_time_ms": 756,
+          "error_code": "DB_001"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T20:22:17",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-5815263",
+          "response_time_ms": 22748
+        }
+      },
+      {
+        "timestamp": "2025-09-12T20:38:18",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-3871087",
+          "response_time_ms": 24208,
+          "error_code": "E003"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T20:48:34",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-9320689",
+          "response_time_ms": 20096
+        }
+      },
+      {
+        "timestamp": "2025-09-12T20:43:32",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-6432366",
+          "response_time_ms": 14795
+        }
+      },
+      {
+        "timestamp": "2025-09-12T21:04:15",
+        "component": "cache_layer",
+        "message": "Cache serialization error",
+        "context": {
+          "request_id": "req-9094514",
+          "response_time_ms": 16416,
+          "error_code": "AUTH_001"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T21:30:07",
+        "component": "search_engine",
+        "message": "Query parsing error in search terms",
+        "context": {
+          "request_id": "req-1856214",
+          "error_code": "AUTH_001"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T21:48:11",
+        "component": "database",
+        "message": "Database disk space critical",
+        "context": {
+          "request_id": "req-2363238",
+          "response_time_ms": 15411
+        }
+      },
+      {
+        "timestamp": "2025-09-12T21:57:36",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-9139195",
+          "response_time_ms": 4495,
+          "error_code": "E003"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T21:51:15",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-3692457",
+          "response_time_ms": 22962
+        }
+      },
+      {
+        "timestamp": "2025-09-12T22:10:59",
+        "component": "cache_layer",
+        "message": "Cache cluster node failed healthcheck",
+        "context": {
+          "request_id": "req-2032017",
+          "response_time_ms": 19787,
+          "error_code": "AUTH_001"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T22:26:07",
+        "component": "search_engine",
+        "message": "Elasticsearch cluster unreachable",
+        "context": {
+          "request_id": "req-1483231"
+        }
+      },
+      {
+        "timestamp": "2025-09-12T22:26:36",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-3517113",
+          "response_time_ms": 11532
+        }
+      },
+      {
+        "timestamp": "2025-09-12T23:24:08",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-9235455",
+          "response_time_ms": 20403
+        }
+      },
+      {
+        "timestamp": "2025-09-12T23:54:38",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-6847027",
+          "response_time_ms": 8019
+        }
+      },
+      {
+        "timestamp": "2025-09-12T23:52:54",
+        "component": "database",
+        "message": "Index corruption detected on products table",
+        "context": {
+          "request_id": "req-8846946",
+          "response_time_ms": 17847
+        }
+      }
+    ],
+    "hourly_error_distribution": {
+      "00:00": 18,
+      "01:00": 18,
+      "02:00": 6,
+      "03:00": 6,
+      "04:00": 6,
+      "05:00": 6,
+      "06:00": 6,
+      "07:00": 18,
+      "08:00": 18,
+      "09:00": 24,
+      "10:00": 24,
+      "11:00": 24,
+      "12:00": 24,
+      "13:00": 24,
+      "14:00": 24,
+      "15:00": 24,
+      "16:00": 24,
+      "17:00": 24,
+      "18:00": 36,
+      "19:00": 36,
+      "20:00": 36,
+      "21:00": 36,
+      "22:00": 36,
+      "23:00": 18
+    }
+  },
+  "performance_analysis": {
+    "component_health": {
+      "web_server": {
+        "cpu_usage_percent": {
+          "average": 38.66,
+          "maximum": 95.0,
+          "minimum": 1.44,
+          "sample_count": 1440
+        },
+        "memory_usage_percent": {
+          "average": 59.87,
+          "maximum": 90.0,
+          "minimum": 3.89,
+          "sample_count": 1440
+        },
+        "request_response_time_ms": {
+          "average": 246.97,
+          "maximum": 1721.96,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "active_connections": {
+          "average": 319.18,
+          "maximum": 1000.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "disk_io_ops_per_sec": {
+          "average": 64.19,
+          "maximum": 148.3,
+          "minimum": 1.69,
+          "sample_count": 1440
+        }
+      },
+      "database_server": {
+        "cpu_usage_percent": {
+          "average": 52.24,
+          "maximum": 95.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "memory_usage_percent": {
+          "average": 78.31,
+          "maximum": 95.0,
+          "minimum": 4.66,
+          "sample_count": 1440
+        },
+        "query_response_time_ms": {
+          "average": 98.32,
+          "maximum": 1417.78,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "active_connections": {
+          "average": 77.27,
+          "maximum": 200.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "disk_usage_percent": {
+          "average": 76.4,
+          "maximum": 95.0,
+          "minimum": 15.55,
+          "sample_count": 1440
+        },
+        "queries_per_second": {
+          "average": 158.78,
+          "maximum": 500.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        }
+      },
+      "cache_server": {
+        "cpu_usage_percent": {
+          "average": 19.33,
+          "maximum": 50.29,
+          "minimum": 0.06,
+          "sample_count": 1440
+        },
+        "memory_usage_percent": {
+          "average": 61.1,
+          "maximum": 90.0,
+          "minimum": 0.11,
+          "sample_count": 1440
+        },
+        "hit_rate_percent": {
+          "average": 83.2,
+          "maximum": 99.0,
+          "minimum": 19.01,
+          "sample_count": 1440
+        },
+        "operations_per_second": {
+          "average": 1282.99,
+          "maximum": 2901.41,
+          "minimum": 72.85,
+          "sample_count": 1440
+        },
+        "network_throughput_mbps": {
+          "average": 129.18,
+          "maximum": 341.47,
+          "minimum": 0.0,
+          "sample_count": 1440
+        }
+      },
+      "load_balancer": {
+        "cpu_usage_percent": {
+          "average": 16.47,
+          "maximum": 60.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "memory_usage_percent": {
+          "average": 30.43,
+          "maximum": 70.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "requests_per_second": {
+          "average": 781.5,
+          "maximum": 2000.0,
+          "minimum": 26.37,
+          "sample_count": 1440
+        },
+        "response_time_ms": {
+          "average": 8.66,
+          "maximum": 100.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "active_backend_servers": {
+          "average": 4.63,
+          "maximum": 6.0,
+          "minimum": 0.72,
+          "sample_count": 1440
+        }
+      },
+      "application_server": {
+        "cpu_usage_percent": {
+          "average": 56.34,
+          "maximum": 95.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "memory_usage_percent": {
+          "average": 68.24,
+          "maximum": 90.0,
+          "minimum": 2.47,
+          "sample_count": 1440
+        },
+        "thread_pool_usage_percent": {
+          "average": 38.23,
+          "maximum": 95.0,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "garbage_collection_time_ms": {
+          "average": 30.42,
+          "maximum": 181.85,
+          "minimum": 0.0,
+          "sample_count": 1440
+        },
+        "heap_usage_percent": {
+          "average": 59.27,
+          "maximum": 85.0,
+          "minimum": 2.6,
+          "sample_count": 1440
+        }
+      }
+    },
+    "performance_anomalies": [],
+    "average_metrics": {},
+    "threshold_violations": [
+      {
+        "component": "web_server",
+        "metric_type": "cpu_usage_percent",
+        "threshold": 85,
+        "violation_count": 76,
+        "max_violation_value": 95.0
+      },
+      {
+        "component": "database_server",
+        "metric_type": "cpu_usage_percent",
+        "threshold": 85,
+        "violation_count": 147,
+        "max_violation_value": 95.0
+      },
+      {
+        "component": "database_server",
+        "metric_type": "memory_usage_percent",
+        "threshold": 90,
+        "violation_count": 702,
+        "max_violation_value": 95.0
+      },
+      {
+        "component": "application_server",
+        "metric_type": "cpu_usage_percent",
+        "threshold": 85,
+        "violation_count": 211,
+        "max_violation_value": 95.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "timestamp": "2025-09-14T14:57:20.903736",
+  "summary": "Log analysis detected 6 issues requiring attention",
+  "critical_alerts": [
+    {
+      "type": "critical_errors",
+      "severity": "critical",
+      "message": "Found 46 critical errors, exceeds threshold 10",
+      "details": [
+        {
+          "timestamp": "2025-09-12T00:14:03",
+          "component": "database",
+          "message": "Index corruption detected on products table",
+          "context": {
+            "request_id": "req-3401692",
+            "response_time_ms": 8559
+          }
+        },
+        {
+          "timestamp": "2025-09-12T00:20:16",
+          "component": "search_engine",
+          "message": "Elasticsearch cluster unreachable",
+          "context": {
+            "request_id": "req-3186045"
+          }
+        },
+        {
+          "timestamp": "2025-09-12T00:37:36",
+          "component": "database",
+          "message": "Index corruption detected on products table",
+          "context": {
+            "request_id": "req-4704332",
+            "response_time_ms": 9823
+          }
+        },
+        {
+          "timestamp": "2025-09-12T01:47:12",
+          "component": "database",
+          "message": "Index corruption detected on products table",
+          "context": {
+            "request_id": "req-5783625",
+            "response_time_ms": 15981
+          }
+        },
+        {
+          "timestamp": "2025-09-12T01:50:04",
+          "component": "database",
+          "message": "Database disk space critical",
+          "context": {
+            "request_id": "req-2278465",
+            "response_time_ms": 12571
+          }
+        }
+      ]
+    }
+  ],
+  "warning_alerts": [
+    {
+      "type": "high_error_rate",
+      "severity": "warning",
+      "message": "Error rate 12.41% exceeds threshold 5.0%",
+      "value": 12.407407407407407
+    },
+    {
+      "type": "performance_threshold",
+      "severity": "warning",
+      "message": "web_server cpu_usage_percent exceeded threshold",
+      "component": "web_server",
+      "metric": "cpu_usage_percent"
+    },
+    {
+      "type": "performance_threshold",
+      "severity": "warning",
+      "message": "database_server cpu_usage_percent exceeded threshold",
+      "component": "database_server",
+      "metric": "cpu_usage_percent"
+    },
+    {
+      "type": "performance_threshold",
+      "severity": "warning",
+      "message": "database_server memory_usage_percent exceeded threshold",
+      "component": "database_server",
+      "metric": "memory_usage_percent"
+    },
+    {
+      "type": "performance_threshold",
+      "severity": "warning",
+      "message": "application_server cpu_usage_percent exceeded threshold",
+      "component": "application_server",
+      "metric": "cpu_usage_percent"
+    }
+  ],
+  "recommendations": [
+    "Investigate application logs for recurring errors and consider scaling resources",
+    "Critical errors detected - immediate investigation required"
+  ]
+}

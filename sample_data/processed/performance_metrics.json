@@ -1,0 +1,202 @@
+{
+  "component_health": {
+    "web_server": {
+      "cpu_usage_percent": {
+        "average": 38.66,
+        "maximum": 95.0,
+        "minimum": 1.44,
+        "sample_count": 1440
+      },
+      "memory_usage_percent": {
+        "average": 59.87,
+        "maximum": 90.0,
+        "minimum": 3.89,
+        "sample_count": 1440
+      },
+      "request_response_time_ms": {
+        "average": 246.97,
+        "maximum": 1721.96,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "active_connections": {
+        "average": 319.18,
+        "maximum": 1000.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "disk_io_ops_per_sec": {
+        "average": 64.19,
+        "maximum": 148.3,
+        "minimum": 1.69,
+        "sample_count": 1440
+      }
+    },
+    "database_server": {
+      "cpu_usage_percent": {
+        "average": 52.24,
+        "maximum": 95.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "memory_usage_percent": {
+        "average": 78.31,
+        "maximum": 95.0,
+        "minimum": 4.66,
+        "sample_count": 1440
+      },
+      "query_response_time_ms": {
+        "average": 98.32,
+        "maximum": 1417.78,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "active_connections": {
+        "average": 77.27,
+        "maximum": 200.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "disk_usage_percent": {
+        "average": 76.4,
+        "maximum": 95.0,
+        "minimum": 15.55,
+        "sample_count": 1440
+      },
+      "queries_per_second": {
+        "average": 158.78,
+        "maximum": 500.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      }
+    },
+    "cache_server": {
+      "cpu_usage_percent": {
+        "average": 19.33,
+        "maximum": 50.29,
+        "minimum": 0.06,
+        "sample_count": 1440
+      },
+      "memory_usage_percent": {
+        "average": 61.1,
+        "maximum": 90.0,
+        "minimum": 0.11,
+        "sample_count": 1440
+      },
+      "hit_rate_percent": {
+        "average": 83.2,
+        "maximum": 99.0,
+        "minimum": 19.01,
+        "sample_count": 1440
+      },
+      "operations_per_second": {
+        "average": 1282.99,
+        "maximum": 2901.41,
+        "minimum": 72.85,
+        "sample_count": 1440
+      },
+      "network_throughput_mbps": {
+        "average": 129.18,
+        "maximum": 341.47,
+        "minimum": 0.0,
+        "sample_count": 1440
+      }
+    },
+    "load_balancer": {
+      "cpu_usage_percent": {
+        "average": 16.47,
+        "maximum": 60.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "memory_usage_percent": {
+        "average": 30.43,
+        "maximum": 70.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "requests_per_second": {
+        "average": 781.5,
+        "maximum": 2000.0,
+        "minimum": 26.37,
+        "sample_count": 1440
+      },
+      "response_time_ms": {
+        "average": 8.66,
+        "maximum": 100.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "active_backend_servers": {
+        "average": 4.63,
+        "maximum": 6.0,
+        "minimum": 0.72,
+        "sample_count": 1440
+      }
+    },
+    "application_server": {
+      "cpu_usage_percent": {
+        "average": 56.34,
+        "maximum": 95.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "memory_usage_percent": {
+        "average": 68.24,
+        "maximum": 90.0,
+        "minimum": 2.47,
+        "sample_count": 1440
+      },
+      "thread_pool_usage_percent": {
+        "average": 38.23,
+        "maximum": 95.0,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "garbage_collection_time_ms": {
+        "average": 30.42,
+        "maximum": 181.85,
+        "minimum": 0.0,
+        "sample_count": 1440
+      },
+      "heap_usage_percent": {
+        "average": 59.27,
+        "maximum": 85.0,
+        "minimum": 2.6,
+        "sample_count": 1440
+      }
+    }
+  },
+  "performance_anomalies": [],
+  "average_metrics": {},
+  "threshold_violations": [
+    {
+      "component": "web_server",
+      "metric_type": "cpu_usage_percent",
+      "threshold": 85,
+      "violation_count": 76,
+      "max_violation_value": 95.0
+    },
+    {
+      "component": "database_server",
+      "metric_type": "cpu_usage_percent",
+      "threshold": 85,
+      "violation_count": 147,
+      "max_violation_value": 95.0
+    },
+    {
+      "component": "database_server",
+      "metric_type": "memory_usage_percent",
+      "threshold": 90,
+      "violation_count": 702,
+      "max_violation_value": 95.0
+    },
+    {
+      "component": "application_server",
+      "metric_type": "cpu_usage_percent",
+      "threshold": 85,
+      "violation_count": 211,
+      "max_violation_value": 95.0
+    }
+  ]
+}

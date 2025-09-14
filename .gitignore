@@ -1,0 +1,16 @@
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+airflow_login.py
+webserver_config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.env
+
+# Docker
+.env
